@@ -68,4 +68,4 @@ The repository also includes a **video containing sample runs of the agentic fra
 
 The repository is intended to support reproducibility of the experiments reported in the accompanying journal paper. It provides the benchmark metamodels, input descriptions, OCL constraints, generated models, baseline outputs, implementation source code, and demonstration material used in the evaluation.
 
-[Try the tool using the Gradio live interface](https://09f171c326fd63c34a.gradio.live)
+[Try the tool using the Gradio live interface](https://73471d51ef8faf2f53.gradio.live)
